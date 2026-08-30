@@ -1,0 +1,196 @@
+@font-face {
+    font-family: "montserrat";
+    src: url("../fonts/montserrat.ttf") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+}
+
+html {
+    direction: ltr;
+}
+
+:root {
+    --brand-primary: #5887ff;
+    --brand-secondary: #ff8e60;
+    --brand-accent: #6bc5a2;
+    --brand-light: #f8fafc;
+    --brand-dark: #3d3c40;
+    --brand-header-footer: #5887ff;
+    --md-primary-fg-color: var(--brand-primary);
+    --md-primary-fg-color--light: #7ea2ff;
+    --md-primary-fg-color--dark: #4265bf;
+    --md-accent-fg-color: var(--brand-secondary);
+}
+
+[data-md-color-scheme="default"] {
+    --md-default-bg-color: var(--brand-light);
+    --md-default-fg-color: var(--brand-dark);
+    --md-typeset-a-color: var(--brand-primary);
+    --md-code-bg-color: #eef3ff;
+}
+
+[data-md-color-scheme="slate"] {
+    --md-default-bg-color: var(--brand-dark);
+    --md-default-fg-color: var(--brand-light);
+    --md-typeset-a-color: #8facff;
+    --md-code-bg-color: #333238;
+    --md-accent-fg-color: var(--brand-accent);
+}
+
+body,
+input,
+button,
+textarea,
+select {
+    font-family: "montserrat", sans-serif;
+    text-align: left;
+}
+
+h1, h2, h3, h4, h5, h6,
+.md-typeset,
+.md-header,
+.md-tabs {
+    font-family: "montserrat", sans-serif;
+}
+
+
+.doc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+    gap: 0.75rem;
+    margin: 1rem 0 1.5rem;
+}
+
+.doc-card {
+    display: block;
+    padding: 1rem;
+    border: 1px solid var(--md-default-fg-color--lightest);
+    border-radius: 0.6rem;
+    background: var(--md-code-bg-color);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.doc-card:hover {
+    border-color: var(--md-accent-fg-color);
+}
+
+.md-footer {
+    background-color: var(--brand-header-footer) !important;
+    color: #ffffff;
+}
+
+.md-footer-meta {
+    background-color: var(--brand-header-footer) !important;
+    color: #ffffff;
+}
+
+.md-footer a,
+.md-footer-meta a {
+    color: #ffffff;
+}
+
+.md-header {
+    background-color: var(--brand-header-footer) !important;
+}
+
+/* =========================================================
+   Notimo Documentation — Custom Cards
+   ========================================================= */
+
+.notimo-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+    margin: 1.25rem 0;
+}
+
+.notimo-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 176px;
+    padding: 1.25rem;
+    border: 1px solid var(--md-default-fg-color--lighter);
+    border-radius: 0.75rem;
+    background: var(--md-code-bg-color);
+    color: var(--md-default-fg-color);
+    text-decoration: none !important;
+    box-shadow: none;
+    transition: transform 160ms ease,
+    border-color 160ms ease,
+    box-shadow 160ms ease,
+    background-color 160ms ease;
+}
+
+.notimo-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--md-primary-fg-color);
+    background: var(--md-default-bg-color);
+    box-shadow: 0 10px 25px rgb(0 0 0 / 10%);
+}
+
+.notimo-card__icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.7rem;
+    height: 2.7rem;
+    margin-bottom: 1rem;
+    border-radius: 0.65rem;
+    background: color-mix(
+            in srgb,
+            var(--md-primary-fg-color) 14%,
+            transparent
+    );
+    color: var(--md-primary-fg-color);
+    font-size: 1.3rem;
+}
+
+.notimo-card__title {
+    margin: 0 0 0.4rem;
+    color: var(--md-default-fg-color);
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.notimo-card__description {
+    margin: 0;
+    color: var(--md-default-fg-color--light);
+    font-size: 0.85rem;
+    line-height: 1.7;
+}
+
+.notimo-card__arrow {
+    margin-top: auto;
+    padding-top: 1rem;
+    color: var(--md-primary-fg-color);
+    font-weight: 600;
+    font-size: 0.82rem;
+}
+
+.notimo-card:hover .notimo-card__arrow {
+    text-decoration: underline;
+}
+
+/* Small screens */
+@media screen and (max-width: 480px) {
+    .notimo-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+[dir=ltr] .md-nav--primary .md-nav__list {
+    padding-left: 1rem !important;
+}
+
+.md-nav__item--section > .md-nav__link:not(.md-nav__container) {
+    color: var(--brand-primary) !important;
+}
+
+.md-nav__item .md-nav__link--active, .md-nav__item .md-nav__link--active code {
+    color: var(--brand-secondary) !important;
+}
+
+.md-tabs__item--active .md-tabs__link {
+    font-weight: bold;
+}

@@ -1,0 +1,206 @@
+site_name: Notimo Docs
+site_description: Official documentation for Notimo APIs, integrations, and community resources
+site_author: Notimo
+site_url: https://docs.notimo.com
+
+repo_name: Notimo
+
+copyright: >
+  Copyright © Notimo — Made with Material for MkDocs
+
+theme:
+  name: material
+  language: en
+  logo: assets/images/notimo-logo-white.png
+  favicon: assets/images/notimo-logo.png
+
+  palette:
+    - scheme: default
+      primary: custom
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+
+    - scheme: slate
+      primary: custom
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+  font:
+    text: Inter
+    code: JetBrains Mono
+
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.path
+    - toc.follow
+    - search.suggest
+    - navigation.indexes
+    - navigation.instant
+    - navigation.instant.prefetch
+    - navigation.instant.progress
+#    - navigation.instant.preview
+    - content.action.view
+    - content.code.annotate
+    - content.code.copy
+    - content.code.select
+    # - content.footnote.tooltips
+    - content.tabs.link
+    - content.tooltips
+    # - header.autohide
+    - navigation.footer
+    # - navigation.prune
+    - navigation.tabs.sticky
+    - navigation.tracking
+    - search.highlight
+    - search.share
+    - announce.dismiss
+
+plugins:
+  - search
+  - optimize
+
+extra_javascript:
+  - assets/javascripts/feedback.js
+
+# Extensions
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.betterem:
+      smart_enable: all
+  - pymdownx.caret
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.magiclink:
+      normalize_issue_symbols: true
+      repo_url_shorthand: true
+      user: squidfunk
+      repo: mkdocs-material
+  - pymdownx.mark
+  - pymdownx.smartsymbols
+  - pymdownx.snippets:
+      auto_append:
+        - includes/mkdocs.md
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+      combine_header_slug: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tilde
+
+extra:
+  homepage: /
+  generator: false
+  version:
+    provider: mike
+    default: latest
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/notimo-online
+      name: GitHub
+    - icon: fontawesome/brands/instagram
+      link: https://www.instagram.com/notimo.online
+      name: Instagram
+    - icon: fontawesome/brands/youtube
+      link: https://www.youtube.com/@notimo.online
+      name: YouTube
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/company/notimo-online/
+      name: LinkedIn
+    - icon: material/email
+      link: mailto:info@notimo.online
+      name: Email
+  analytics:
+    feedback:
+      title: Was this page helpful?
+      ratings:
+        - icon: material/thumb-up-outline
+          name: Yes, This page was helpful
+          data: 1
+          note: >-
+            Thanks for your feedback!
+        - icon: material/thumb-down-outline
+          name: This page could be improved
+          data: 0
+          note: >-
+            Thanks for your feedback! Help us improve this page by
+            using our <a href="https://notimo.online/contact/" target="_blank" rel="noopener">feedback form</a>.
+
+
+extra_css:
+  - assets/stylesheets/extra.css
+
+nav:
+  - Home: index.md
+
+  - User Guides:
+      - Overview: user-guides/overview.md
+      - Account:
+          - Sign Up: user-guides/sign-up.md
+          - Sign In: user-guides/sign-in.md
+      - Setup:
+          - Add Domain: user-guides/setup/add-domain.md
+          - Add SDK Script: user-guides/setup/add-sdk-script.md
+          - Verify Domain: user-guides/setup/verify-domain.md
+      - Settings:
+          - Time Zone: user-guides/settings/time-zone.md
+
+  - Developer Guides:
+      - Overview: developer-guides/overview.md
+      - Getting Started: developer-guides/getting-started.md
+      - Authentication:
+          - Get Token: developer-guides/authentication/get-token.md
+      - Onsite:
+          - Get Onsite List: developer-guides/onsite/get-onsite-list.md
+          - Create Onsite: developer-guides/onsite/create-onsite.md
+          - Create Simple Onsite: developer-guides/onsite/create-onsite-simple.md
+          - Update Onsite: developer-guides/onsite/update-onsite.md
+          - Update Onsite Status: developer-guides/onsite/update-onsite-status.md
+          - Get Onsite Attributes: developer-guides/onsite/get-onsite-attributes.md
+          - Get Onsite Countries: developer-guides/onsite/get-onsite-countries.md
+          - Get Onsite Languages: developer-guides/onsite/get-onsite-languages.md
+      - Setup:
+          - Get Setup Script: developer-guides/setup/get-setup-script.md
+          - Get Active Domains: developer-guides/setup/get-domains.md
+      - Storage:
+          - Get Documents: developer-guides/storage/get-documents.md
+          - Get Document: developer-guides/storage/get-document.md
+          - Upload File: developer-guides/storage/upload-file.md
+          - Get File Content: developer-guides/storage/get-file-content.md
+          - Delete File: developer-guides/storage/delete-file.md
+          - List Files: developer-guides/storage/list-files.md
+
+  - Integrations:
+      - Overview: integrations/overview.md
+      - WordPress Plugin: integrations/wordpress.md
