@@ -194,3 +194,18 @@ h1, h2, h3, h4, h5, h6,
 .md-tabs__item--active .md-tabs__link {
     font-weight: bold;
 }
+
+.notimo-badge {
+    display: inline-block;
+    margin-left: 0.35rem;
+    padding: 0.05rem 0.3rem;
+    border: 1px solid currentcolor;
+    border-radius: 5px;
+    font-size: 0.45rem;
+    font-weight: 600;
+    line-height: 1.5;
+    vertical-align: 0.5rem;
+    opacity: 0.7;
+    color: var(--brand-secondary);
+    margin-top: 2px;
+}

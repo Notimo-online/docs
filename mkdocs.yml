@@ -68,6 +68,7 @@ plugins:
 
 extra_javascript:
   - assets/javascripts/feedback.js
+  - assets/javascripts/nav-badges.js
 
 # Extensions
 markdown_extensions:
@@ -204,3 +205,11 @@ nav:
   - Integrations:
       - Overview: integrations/overview.md
       - WordPress Plugin: integrations/wordpress.md
+
+  - MCP:
+      - Overview: mcp/overview.md
+      - Configuration: mcp/configuration.md
+      - Tools: mcp/tools.md
+      - Example: mcp/example.md
+      - Troubleshooting: mcp/troubleshooting.md
+      - Popular Clients: mcp/popular-clients.md
