@@ -2,31 +2,38 @@
 
 ## Example requests for an AI agent
 
-After connecting, you can ask the agent:
+After connecting, start with a read-only request:
 
 ```text
-List my valid domains.
+Use Notimo to list my active domains.
+```
+
+You can also ask:
+
+```text
+Show my first 20 onsite campaigns.
 ```
 
 ```text
-Show the first 20 onsites.
+List my uploaded documents.
 ```
 
 ```text
-Create an inactive onsite titled "Summer promotion" with this HTML:
-<div>Save 20% today</div>
+Create an inactive onsite campaign with the message "Welcome to our store."
 ```
 
 ```text
 Find onsite 12345 and update its title to "Updated promotion".
 ```
 
-For destructive operations, clients should ask for confirmation before calling
-`delete_onsite` or changing an onsite’s status.
+Review proposed changes before approving actions. Your connection can create,
+edit, and delete content within your account's permissions. Clients should ask
+for confirmation before calling `delete_onsite` or changing an onsite's status.
 
 ## Direct HTTP smoke test
 
-This verifies that the MCP endpoint is reachable:
+For developers: this verifies that the MCP endpoint is reachable with an API
+token. Assistants that use OAuth do not need this test.
 
 ```bash
 curl -i -X POST https://mcp.notimo.online/mcp \

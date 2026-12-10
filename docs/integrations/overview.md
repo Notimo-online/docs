@@ -11,6 +11,7 @@ Notimo integrations connect external platforms to Notimo in a controlled way so 
     ---
 
     Official WordPress integration for installing Notimo on a WordPress site.
+    Available in the WordPress.org plugin directory.
 
     [:octicons-arrow-right-24: Open WordPress Plugin](wordpress.md)
 

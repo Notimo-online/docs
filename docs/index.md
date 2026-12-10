@@ -62,6 +62,14 @@ Our goal with Notimo is simple: make onsite communication smarter, faster, and m
 
     [:octicons-arrow-right-24: Open Integrations](integrations/overview.md)
 
+-   :material-puzzle-outline:{ .lg .middle } __MCP__
+
+    ---
+
+    Browse how to connect Notimo MCP server.
+
+    [:octicons-arrow-right-24: Open MCP Guides](mcp/overview.md)
+
 </div>
 
 

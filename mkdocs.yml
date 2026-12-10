@@ -207,8 +207,8 @@ nav:
 
   - MCP:
       - Overview: mcp/overview.md
+      - Connect AI Agents: mcp/popular-clients.md
       - Configuration: mcp/configuration.md
       - Tools: mcp/tools.md
       - Example: mcp/example.md
       - Troubleshooting: mcp/troubleshooting.md
-      - Popular Clients: mcp/popular-clients.md
