@@ -160,6 +160,7 @@ extra:
 
 extra_css:
   - assets/stylesheets/extra.css
+  - assets/stylesheets/notimo-sitebar.css
 
 nav:
   - Home: index.md

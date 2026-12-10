@@ -1,0 +1,233 @@
+
+/* =========================================================
+   Notimo website bar (links to notimo.online, above the docs header)
+   ========================================================= */
+
+.nt-sitebar {
+    position: relative;
+    z-index: 5;
+    background: var(--md-default-bg-color);
+    border-bottom: 1px solid var(--md-default-fg-color--lightest);
+    font-size: 0.68rem;
+}
+
+.nt-sitebar__inner {
+    display: flex;
+    align-items: center;
+    min-height: 2.2rem;
+    padding: 0 0.8rem;
+}
+
+.nt-sitebar__toggle-input {
+    display: none;
+}
+
+.nt-sitebar .nt-sitebar__brand {
+    display: none;
+    color: var(--md-default-fg-color) !important;
+    font-weight: 700;
+}
+
+.nt-sitebar__links {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    gap: 1.1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.nt-sitebar__links > li {
+    position: relative;
+    margin: 0;
+}
+
+.nt-sitebar a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.2rem;
+    color: var(--md-default-fg-color--light);
+    text-decoration: none;
+    transition: color 120ms ease;
+}
+
+.nt-sitebar a:hover,
+.nt-sitebar a:focus-visible {
+    color: var(--brand-secondary);
+}
+
+.nt-sitebar a.nt-sitebar__active {
+    color: var(--brand-secondary);
+    font-weight: 600;
+}
+
+.nt-sitebar__trust {
+    padding: 0.1rem 0.45rem;
+    border: 1px solid var(--brand-accent);
+    border-radius: 0.3rem;
+    color: var(--brand-accent) !important;
+}
+
+.nt-sitebar__spacer {
+    flex: 1;
+}
+
+.nt-sitebar__btn {
+    padding: 0.15rem 0.7rem;
+    border: 1px solid var(--brand-primary);
+    border-radius: 0.3rem;
+    color: var(--brand-primary) !important;
+    font-weight: 600;
+}
+
+.nt-sitebar__btn--primary {
+    background: var(--brand-primary);
+    color: #ffffff !important;
+}
+
+.nt-sitebar__btn--primary:hover {
+    background: var(--md-primary-fg-color--dark);
+}
+
+/* Products dropdown (desktop) */
+.nt-sitebar__menu {
+    position: absolute;
+    top: 100%;
+    left: -0.8rem;
+    display: none;
+    min-width: 17rem;
+    margin: 0;
+    padding: 0.5rem;
+    list-style: none;
+    background: var(--md-default-bg-color);
+    border: 1px solid var(--md-default-fg-color--lightest);
+    border-radius: 0.6rem;
+    box-shadow: 0 10px 25px rgb(0 0 0 / 12%);
+}
+
+.nt-sitebar__dropdown:hover .nt-sitebar__menu,
+.nt-sitebar__dropdown:focus-within .nt-sitebar__menu {
+    display: block;
+}
+
+.nt-sitebar__menu li {
+    margin: 0;
+}
+
+.nt-sitebar__menu a {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.1rem;
+    padding: 0.45rem 0.6rem;
+    border-radius: 0.4rem;
+}
+
+.nt-sitebar__menu a:hover {
+    background: var(--md-code-bg-color);
+}
+
+.nt-sitebar__menu strong {
+    color: var(--brand-primary);
+    font-weight: 600;
+}
+
+.nt-sitebar__menu span {
+    color: var(--md-default-fg-color--light);
+    font-size: 0.62rem;
+}
+
+.nt-sitebar__menu-footer a {
+    margin-top: 0.3rem;
+    background: var(--md-code-bg-color);
+    color: var(--md-default-fg-color) !important;
+    font-weight: 600;
+}
+
+.nt-sitebar__toggle {
+    display: none;
+}
+
+/* Mobile: collapsible list */
+@media screen and (max-width: 59.9844em) {
+    .nt-sitebar__inner {
+        flex-wrap: wrap;
+    }
+
+    .nt-sitebar .nt-sitebar__brand {
+        display: inline-flex;
+    }
+
+    .nt-sitebar .nt-sitebar__brand,
+    .nt-sitebar__toggle {
+        min-height: 2.2rem;
+    }
+
+    .nt-sitebar__toggle {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.2rem;
+        margin-left: auto;
+        color: var(--md-default-fg-color--light);
+        cursor: pointer;
+    }
+
+    .nt-sitebar__links {
+        display: none;
+        flex-basis: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.2rem;
+        padding: 0.4rem 0 0.8rem;
+    }
+
+    .nt-sitebar__toggle-input:checked ~ .nt-sitebar__links {
+        display: flex;
+    }
+
+    .nt-sitebar__toggle-input:checked ~ .nt-sitebar__toggle svg {
+        transform: rotate(180deg);
+    }
+
+    .nt-sitebar__links > li > a {
+        padding: 0.35rem 0;
+        font-size: 0.75rem;
+        font-weight: 600;
+    }
+
+    .nt-sitebar__menu {
+        position: static;
+        display: block;
+        min-width: 0;
+        margin: 0 0 0.3rem 0.4rem;
+        padding: 0 0 0 0.6rem;
+        border: 0;
+        border-left: 1px solid var(--md-default-fg-color--lightest);
+        border-radius: 0;
+        box-shadow: none;
+        background: transparent;
+    }
+
+    .nt-sitebar__menu span,
+    .nt-sitebar__menu-footer {
+        display: none;
+    }
+
+    .nt-sitebar__menu strong {
+        color: var(--md-default-fg-color--light);
+        font-weight: 500;
+    }
+
+    .nt-sitebar__dropdown > a svg,
+    .nt-sitebar__spacer {
+        display: none;
+    }
+
+    .nt-sitebar__trust,
+    .nt-sitebar__btn {
+        justify-content: center;
+        width: 100%;
+        padding: 0.4rem !important;
+    }
+}
