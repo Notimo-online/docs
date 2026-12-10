@@ -1,5 +1,4 @@
 var NOTIMO_TAB_BADGES = {
-    "MCP": "alpha"
 }
 
 document$.subscribe(function () {

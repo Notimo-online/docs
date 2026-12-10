@@ -13,11 +13,6 @@ You never need to copy a token into your assistant. When you connect, the
 assistant opens the **Notimo connection page**. Sign in with your Notimo
 account, or choose **API token** on that page, and then approve access.
 
-!!! warning "Alpha"
-
-    The Notimo MCP server is in alpha. Setup steps, tools, and behavior may
-    change.
-
 !!! warning "Enter credentials only on the Notimo connection page"
 
     Do not paste passwords or API tokens into an AI conversation, a prompt, or

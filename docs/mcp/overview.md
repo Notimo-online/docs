@@ -9,13 +9,6 @@ MCP ([Model Context Protocol](https://modelcontextprotocol.io/)) is an open
 standard that AI assistants use to discover and call external tools. Notimo
 exposes its API as MCP tools, so you do not need to write any integration code.
 
-!!! warning "Alpha"
-
-    The Notimo MCP server is in alpha. Tools, names, and behavior may change
-    without notice, and some features may be incomplete. Review every action
-    before you approve it.
-    Check the [Release Notes](../release-notes/index.md) for updates.
-
 ## Connection details
 
 | Setting | Value |
